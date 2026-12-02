@@ -40,3 +40,9 @@ FastAPI and Uvicorn serve the API through ASGI. Persistence currently uses synch
 ```bash
 python -m pytest -q
 ```
+
+## Project Attribution
+
+This project and its submission evidence were imported from
+[`BhumiZalte12/net-pulse-capstone`](https://github.com/BhumiZalte12/net-pulse-capstone).
+The original Git history and commit authorship are preserved.
